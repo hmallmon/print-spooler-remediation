@@ -15,8 +15,15 @@ Features
 
 Project Structure
 
-Show Code
-Download diagram SVG
+## Project Structure
+print-spooler-remediation/
+├── invoke-spoolerfix.ps1
+├── readme.md
+├── .gitignore
+├── logs/
+└── screenshots/
+    ├── remediation-output.png
+    └── audit-log-sample.png
 
 Prerequisites
 
