@@ -14,7 +14,7 @@ Features
 • Incident Audit Logging: Exports a timestamped CSV report to the logs/ directory recording printer names, drivers, ports, stuck job counts, and actions taken.
 
 Project Structure
-
+```
 ## Project Structure
 print-spooler-remediation/
 ├── invoke-spoolerfix.ps1
@@ -24,7 +24,7 @@ print-spooler-remediation/
 └── screenshots/
     ├── remediation-output.png
     └── audit-log-sample.png
-
+```
 Prerequisites
 
 • Windows 10 or Windows 11
